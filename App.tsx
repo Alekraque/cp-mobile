@@ -16,8 +16,12 @@ const religiousQuotes = quotesData.quotes.filter(
 );
 
 export default function App() {
-  function handleMotivationalRefresh() {}
-  function handleReligiousRefresh() {}
+  function handleMotivationalRefresh() {
+    setMotivational(getRandomItem(motivationalQuotes));
+  }
+  function handleReligiousRefresh() {
+    setReligious(getRandomItem(religiousQuotes));
+  }
 
   const [motivational, setMotivational] = useState(
     getRandomItem(motivationalQuotes)
